@@ -29,3 +29,7 @@ python app.py
 cd frontend
 npm install
 npm start
+
+## Architecture Diagram
+
+![Architecture](screenshots/architecture.jpeg)
