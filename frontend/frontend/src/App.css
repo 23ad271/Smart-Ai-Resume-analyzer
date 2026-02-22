@@ -1,0 +1,91 @@
+/* Global Page Styling */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #eef2f3, #dfe9f3);
+}
+
+/* Main Container */
+.container {
+  width: 90%;
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Heading */
+.title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* File Input */
+input[type="file"] {
+  margin: 15px 0;
+}
+
+/* Upload Button */
+button {
+  padding: 12px 25px;
+  border: none;
+  background: #4CAF50;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #45a049;
+}
+
+/* Message */
+.message {
+  margin-top: 15px;
+  font-weight: 500;
+  color: #555;
+}
+
+/* File Link */
+.file-link {
+  margin-top: 15px;
+}
+
+.file-link a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.file-link a:hover {
+  text-decoration: underline;
+}
+
+/* Extracted Text Box */
+.text-box {
+  margin-top: 25px;
+  padding: 20px;
+  background: #f7f9fc;
+  border-radius: 8px;
+  text-align: left;
+  white-space: pre-wrap;
+  max-height: 300px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+}
+
+/* Section Titles */
+.section-title {
+  margin-top: 25px;
+  font-size: 20px;
+  color: #333;
+  border-bottom: 2px solid #4CAF50;
+  padding-bottom: 5px;
+}
